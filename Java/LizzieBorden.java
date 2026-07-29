@@ -1,5 +1,3 @@
-package Java;
-
 public class LizzieBorden {
     public static void main(String[] args) {
         int parents, whacks, motheraxwhacks, fatheraxwhacks;
